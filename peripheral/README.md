@@ -12,6 +12,8 @@ One common Zephyr application implements BlueJoule-GATT-Secure. Platform folders
 | `nrf-52832` | Nordic nRF52 DK / nRF52832 | `nordic` | nrfutil device |
 | `nrf-54l15` | Nordic nRF54L15 DK | `nordic` | nrfutil device |
 | `renesas-da14695-pro` | Renesas DA14695 Development Kit Pro | `renesas` | eZFlashCLI via onboard J-Link |
+| `sil-efr32xg22e` | Silicon Labs G22E Explorer Kit | `silabs` | Simplicity Commander |
+| `stm-wba55` | ST NUCLEO-WBA55CG | `st` | STM32CubeProgrammer |
 | `ti-cc2340r5` | TI LP-EM-CC2340R5 | `ti` | UniFlash DSLite |
 
 Every command accepts either the short name or a folder path, including a trailing slash. For shell completion, type `platforms/` and complete the board folder. Only the last path segment selects the platform.

@@ -15,6 +15,16 @@
       "zephyr": "/path/to/ncs/zephyr",
       "sdk": "/path/to/nordic/toolchain/opt/zephyr-sdk",
       "toolchain": "/path/to/nordic/toolchain"
+    },
+    "silabs": {
+      "python": "/path/to/silabs/venv/python",
+      "zephyr": "/path/to/silabs/zephyr",
+      "sdk": "/path/to/zephyr-sdk-with-arm-zephyr-eabi"
+    },
+    "st": {
+      "python": "/path/to/st/venv/python",
+      "zephyr": "/path/to/st/zephyr",
+      "sdk": "/path/to/zephyr-sdk-with-arm-zephyr-eabi"
     }
   },
   "load": {
@@ -28,6 +38,12 @@
     },
     "nordic": {
       "executable": "/path/to/nrfutil"
+    },
+    "silabs": {
+      "executable": "/path/to/commander"
+    },
+    "st": {
+      "executable": "/path/to/STM32_Programmer_CLI"
     },
     "ti-cc2755p10": {
       "executable": "/path/to/uniflash/dslite",
