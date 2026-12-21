@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-11-03 @ 14:58:24<br>generated on 2026-11-03 @ 23:15:01</sub></p>
+<p align="right"><sub>captured on 2026-11-03 @ 14:58:24<br>generated on 2026-12-21 @ 00:10:29</sub></p>
 
 ## Activity
 
@@ -75,3 +75,8 @@
 | &emsp;&emsp;event energy (avg)&emsp;&emsp; | &emsp;&emsp;event energy (std)&emsp;&emsp; | &emsp;&emsp;energy per period&emsp;&emsp; | &emsp;&emsp;energy per day&emsp;&emsp; | &emsp;&emsp;&emsp;**EM&bull;eralds**&emsp;&emsp;&emsp;
 |:---:|:---:|:---:|:---:|:---:|
 | 396.7 µJ |  2.0 µJ | 453.3 µJ |  3.9 J | 20.43 |
+
+## Typical Event
+
+<p align="center"><img src="event-B.png" alt="Event" width="900"></p>
+
