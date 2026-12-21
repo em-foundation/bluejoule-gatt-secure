@@ -1,6 +1,6 @@
 # Secure GATT peripheral tools
 
-All three platform builds merge prj_secure.conf last: LE Secure Connections / Just Works, encrypted GATT, no bonding/settings persistence. Use the secure central in ../central. Fresh functional validation and measurements are pending.
+Platform builds merge prj_secure.conf last: LE Secure Connections / Just Works, encrypted GATT, no bonding/settings persistence. Use the secure central in ../central. Fresh functional validation and measurements are pending.
 
 
 One common Zephyr application implements BlueJoule-GATT-Secure. Platform folders identify hardware; capture identifiers additionally identify the implementation (for example `nrf-52832-zephyr`). The fixed reference central is in `../central/`.
@@ -11,6 +11,7 @@ One common Zephyr application implements BlueJoule-GATT-Secure. Platform folders
 | --- | --- | --- | --- |
 | `nrf-52832` | Nordic nRF52 DK / nRF52832 | `nordic` | nrfutil device |
 | `nrf-54l15` | Nordic nRF54L15 DK | `nordic` | nrfutil device |
+| `renesas-da14695-pro` | Renesas DA14695 Development Kit Pro | `renesas` | eZFlashCLI via onboard J-Link |
 | `ti-cc2340r5` | TI LP-EM-CC2340R5 | `ti` | UniFlash DSLite |
 
 Every command accepts either the short name or a folder path, including a trailing slash. For shell completion, type `platforms/` and complete the board folder. Only the last path segment selects the platform.

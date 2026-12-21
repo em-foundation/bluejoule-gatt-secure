@@ -1,5 +1,10 @@
 {
   "build": {
+    "renesas": {
+      "python": "/path/to/zephyr/venv/python",
+      "zephyr": "/path/to/workspace/zephyr",
+      "sdk": "/path/to/zephyr-sdk-with-arm-zephyr-eabi"
+    },
     "ti": {
       "python": "/path/to/ti/venv/python",
       "zephyr": "/path/to/ti/zephyr",
@@ -13,6 +18,10 @@
     }
   },
   "load": {
+    "renesas": {
+      "executable": "/path/to/ezFlashCLI/venv/Scripts/python.exe",
+      "arguments": ["-B", "/path/to/bluejoule-gatt/peripheral/platforms/renesas-da14695-pro/ezflash_jlink.py", "/path/to/J-Link/JLink_x64.dll"]
+    },
     "ti": {
       "executable": "/path/to/uniflash/dslite",
       "config": "/path/to/peripheral/platforms/ti-cc2340r5/CC2340R5.ccxml"

@@ -63,7 +63,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-11-03T14:26:49.699Z",
-        "generated": "2026-11-03T23:15:01.848Z",
+        "generated": "2026-12-21T00:03:47.041Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,
@@ -75,7 +75,9 @@
             "std": 0.0012684741314518187,
             "droop": 0.016591408459285528
         },
-        "images": []
+        "images": [
+            "event-B.png"
+        ]
     },
     "events": {
         "count": 10,
