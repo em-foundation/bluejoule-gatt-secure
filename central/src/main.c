@@ -91,6 +91,9 @@ static uint8_t bj_status_value;
 static uint32_t run_count;
 static uint32_t pass_count;
 static uint32_t fail_count;
+static uint32_t connected_ms;
+static int32_t encrypted_offset_ms;
+static int32_t status_offset_ms;
 
 static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
 static bool led_ready;
@@ -110,6 +113,8 @@ static void reset_benchmark_state(void)
     phase = BENCH_DISC_PRIMARY;
     passed = false;
     status_seen = false;
+    encrypted_offset_ms = -1;
+    status_offset_ms = -1;
     bj_status_value = 0;
     bj_service_start = 0;
     bj_service_end = 0;
@@ -298,6 +303,9 @@ static uint8_t read_status_func(struct bt_conn *conn, uint8_t err,
         if (length > 0) {
             const uint8_t *bytes = data;
 
+            if (!status_seen) {
+                status_offset_ms = k_uptime_get_32() - connected_ms;
+            }
             bj_status_value = bytes[0];
             status_seen = true;
         }
@@ -416,6 +424,7 @@ static void connected(struct bt_conn *conn, uint8_t err)
         return;
     }
 
+    connected_ms = k_uptime_get_32();
     led_set(true);
     reset_benchmark_state();
 
@@ -446,6 +455,7 @@ static void security_changed(struct bt_conn *conn, bt_security_t level,
     }
 
     /* No GATT traffic is initiated until link encryption is active. */
+    encrypted_offset_ms = k_uptime_get_32() - connected_ms;
     start_discovery();
 }
 #endif
@@ -453,11 +463,13 @@ static void security_changed(struct bt_conn *conn, bt_security_t level,
 static void disconnected(struct bt_conn *conn, uint8_t reason)
 {
     char addr[BT_ADDR_LE_STR_LEN];
+    uint32_t disconnected_offset_ms;
 
     if (conn != default_conn) {
         return;
     }
 
+    disconnected_offset_ms = k_uptime_get_32() - connected_ms;
     bt_addr_le_to_str(bt_conn_get_dst(conn), addr, sizeof(addr));
 
     led_set(false);
@@ -482,6 +494,10 @@ static void disconnected(struct bt_conn *conn, uint8_t reason)
            bj_status_value,
            pass_count,
            fail_count);
+    /* A missing phase is printed as -1. Offsets are relative to connection. */
+    printk("BJ timing %u (ms): connected_uptime %u, encrypted_offset %d, status_offset %d, disconnected_offset %u\n",
+           run_count, connected_ms, encrypted_offset_ms, status_offset_ms,
+           disconnected_offset_ms);
 
     bt_conn_unref(default_conn);
     default_conn = NULL;

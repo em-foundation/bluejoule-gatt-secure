@@ -63,7 +63,7 @@ def main():
                 command += ['--serialno', args.probe]
             command += [str(image)]
         elif platform['loader'] == 'stm32cubeprogrammer':
-            command = [str(tool), '--connect', 'port=swd', 'reset=HWrst']
+            command = [str(tool), '--connect', 'port=swd', 'mode=UR', 'reset=HWrst', 'freq=1000']
             if args.probe:
                 command += ['sn='+args.probe]
             command += ['--download', str(image), '--start']

@@ -14,4 +14,4 @@ Install Zephyr SDK 1.0.1 for your host, with the ARM toolchain. Install Python d
 
 Point the benchmark's local environment settings at this Python, Zephyr checkout, and SDK. The frozen manifest pins repository commits; its `self.path` is descriptive of the original manifest repository, so the copied local manifest may reside in your `manifest/` directory. Recreating these environments from zero has not yet been tested. No local tracked Zephyr changes were reported when this snapshot was recorded; changes in other modules must also be checked before attributing a historical capture.
 
-Loading note: a sleeping board may require holding reset while starting load.py, then releasing reset promptly after the command starts. This sequence worked during maintainer testing.
+The loader connects under hardware reset at 1 MHz SWD. If the MCU still does not respond, hold RESET while starting `load.py` and release it promptly after the command starts.
