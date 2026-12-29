@@ -4,11 +4,35 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-11-03 @ 15:16:36<br>generated on 2026-12-21 @ 00:10:27</sub></p>
+<p align="right"><sub>captured on 2026-11-03 @ 15:16:36<br>generated on 2026-12-29 @ 23:55:15</sub></p>
 
 ## Activity
 
-
+- Activity: Bluetooth Low Energy peripheral connection and GATT transaction
+- Role: BLE peripheral
+- PHY: LE 1M
+- TX power: 0 dBm
+- Advertising: connectable advertising used only to establish the connection
+- Advertising payload: includes the BlueJoule-GATT service UUID in the primary advertising packet
+- Scored window: begins with the connection transaction and excludes preceding advertising energy
+- Transaction: connect, link-layer setup, targeted service discovery, targeted characteristic discovery, write `Command`, read `Status`, disconnect, return toward idle or sleep
+- Discovery: targeted to the benchmark service and characteristics; full generic GATT enumeration is not required
+- Service UUID: `0000b100-0000-1000-8000-00805f9b34fb`
+- Status characteristic UUID: `0000b101-0000-1000-8000-00805f9b34fb`
+- Status characteristic operation: read
+- Command characteristic UUID: `0000b102-0000-1000-8000-00805f9b34fb`
+- Command characteristic operation: write
+- Handle discovery: benchmark central knows the UUIDs but discovers handles at runtime
+- Primary measured quantity: energy per completed BlueJoule-GATT transaction
+- Conformance basis: observable behavior, not a canonical source implementation
+- Addition: LE Secure Connections / Just Works pairing on every transaction
+- Addition: establish link encryption before application characteristic data access
+- Addition: no bonding and no persistent pairing state
+- Transaction: connect, pairing and encryption setup, targeted GATT discovery, write Command (0x04), read Status (0x84), disconnect, return toward idle/sleep
+- Scored scope: includes connection, pairing/encryption and application exchange; excludes preceding advertising
+- Central: dedicated secure reference central; the ordinary GATT central is not interchangeable
+- PHY and nominal TX power: LE 1M, 0 dBm
+- Measurement parameters and final scan boundaries require validation before publishing scores
 
 
 ## Platform
