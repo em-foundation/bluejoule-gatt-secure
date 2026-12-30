@@ -8,6 +8,25 @@ Public scores and comparisons are maintained on the [BlueJoule website](https://
 
 Release 26.12 includes ten scored 3.0 V captures. Renesas DA14531 and STM32WBA55 secure captures are retained as unscored engineering evidence.
 
+### Current capture scores
+
+Latest results on this branch, projected at one transaction per 10 seconds. These tables support technical review and may precede the public leaderboard update.
+
+| Capture | EM•eralds |
+| --- | ---: |
+| [nrf-52832-emscript/3V0-J](captures/nrf-52832-emscript/3V0-J/ABOUT.md) | 12.48 |
+| [nrf-52832-zephyr/3V0-J](captures/nrf-52832-zephyr/3V0-J/ABOUT.md) | 9.82 |
+| [nrf-54l15-emscript/3V0-J](captures/nrf-54l15-emscript/3V0-J/ABOUT.md) | 22.48 |
+| [nrf-54l15-zephyr/3V0-J](captures/nrf-54l15-zephyr/3V0-J/ABOUT.md) | 20.43 |
+| [sil-efr32xg22e-zephyr/3V0-J](captures/sil-efr32xg22e-zephyr/3V0-J/ABOUT.md) | 12.47 |
+| [ti-cc2340r5-emscript/3V0-J](captures/ti-cc2340r5-emscript/3V0-J/ABOUT.md) | 4.49 |
+| [ti-cc2340r5-emscript-B/3V0-J](captures/ti-cc2340r5-emscript-B/3V0-J/ABOUT.md) | 5.10 |
+| [ti-cc2340r5-zephyr/3V0-J](captures/ti-cc2340r5-zephyr/3V0-J/ABOUT.md) | 1.47 |
+| [ti-cc2755p10-emscript/3V0-J](captures/ti-cc2755p10-emscript/3V0-J/ABOUT.md) | 5.68 |
+| [ti-cc2755p10-zephyr/3V0-J](captures/ti-cc2755p10-zephyr/3V0-J/ABOUT.md) | 1.37 |
+
+Unscored captures: `ren-da14531-sdk6/3V0-J` and `stm-wba55-zephyr/3V0-J`.
+
 ## Workload
 
 A peripheral advertises the BlueJoule-GATT service, connects to the secure reference central, performs LE Secure Connections / Just Works pairing without bonding, establishes encryption, completes targeted discovery and the Command write (0x04) / Status read (0x84), then disconnects and returns toward idle. Characteristic data requires encryption. Pairing repeats rather than reusing stored bonds. Advertising before connection is outside the intended scored transaction window.
