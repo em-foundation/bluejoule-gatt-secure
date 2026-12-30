@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt-secure",
-        "url": "file:///C:/Users/bob/work/PEDS/activities/bluejoule-gatt-secure.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt-secure.md",
         "title": "BlueJoule-GATT-Secure",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -47,7 +47,7 @@
     },
     "platform": {
         "moniker": "nrf-54l15-zephyr",
-        "url": "file:///C:/Users/bob/work/PEDS/platforms/nrf-54l15-zephyr.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/nrf-54l15-zephyr.md",
         "title": "Nordic nRF54L15 DK · Zephyr · NCS 3.0.2",
         "factoids": [
             "MCU: Nordic nRF54L15",
@@ -89,7 +89,7 @@
     },
     "power": {
         "moniker": "bench",
-        "url": "file:///C:/Users/bob/work/PEDS/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -103,7 +103,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-11-03T14:58:24.970Z",
-        "generated": "2026-12-29T23:55:17.758Z",
+        "generated": "2026-12-30T00:52:17.378Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,
