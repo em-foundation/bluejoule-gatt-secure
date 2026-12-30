@@ -1,20 +1,12 @@
 # BlueJoule-GATT-Secure
 
-Experimental release candidate for a BLE secure connection benchmark. Current results are from the RC-26.12 development branch.
+A behavioral benchmark for measuring the energy of a BLE secure connection and GATT transaction.
 
-## Current RC scores
+## Results
 
-RC-26.12 capture results at 3.0 V, projected at one transaction per 10 seconds.
+Public scores and comparisons are maintained on the [BlueJoule website](https://novelbits.io/bluejoule/). The capture directories contain the generated `ABOUT.md` and `about.json` results for independent analysis, including projections at one transaction per 10 seconds.
 
-| Capture | EM•eralds |
-| --- | ---: |
-| [nrf-52832-emscript/3V0-J](captures/nrf-52832-emscript/3V0-J/ABOUT.md) | 12.48 |
-| [nrf-52832-zephyr/3V0-J](captures/nrf-52832-zephyr/3V0-J/ABOUT.md) | 9.82 |
-| [nrf-54l15-emscript/3V0-J](captures/nrf-54l15-emscript/3V0-J/ABOUT.md) | 22.48 |
-| [nrf-54l15-zephyr/3V0-J](captures/nrf-54l15-zephyr/3V0-J/ABOUT.md) | 20.43 |
-| [ti-cc2340r5-emscript/3V0-J](captures/ti-cc2340r5-emscript/3V0-J/ABOUT.md) | 4.49 |
-| [ti-cc2340r5-zephyr/3V0-J](captures/ti-cc2340r5-zephyr/3V0-J/ABOUT.md) | 1.47 |
-| [ti-cc2755p10-zephyr/3V0-J](captures/ti-cc2755p10-zephyr/3V0-J/ABOUT.md) | 1.37 |
+Release 26.12 includes ten scored 3.0 V captures. Renesas DA14531 and STM32WBA55 secure captures are retained as unscored engineering evidence.
 
 ## Workload
 
@@ -45,8 +37,8 @@ Recovery erases user nonvolatile memory. Use --hex PATH to load an explicit comp
 
 EM•Script builds remain in Emporium; this repository can retain the corresponding published HEX, build/source provenance and fresh captures. No EM•Script build environment is copied here.
 
-## Collecting the six baselines
+## Collecting captures
 
 For each device and each implementation, retain the exact loaded firmware and source/tool revisions, confirm the secure transaction, and collect fresh raw data into captures/<platform>-<implementation>/3V0-J. Then run the agreed EM•Scope analysis/pack workflow and inspect generated metadata and results. Existing EMR 11–13 engineering captures remain historical evidence, not automatically scored or copied into these placeholders. PEDS activity/platform support for secure report generation must be checked before publishing results.
 
-This is initially a deliberate copy of the ordinary GATT machinery. Consolidation will follow concrete reuse requirements. Improvements and additional targets are welcome on RC-26.12; preserve workload equivalence and distinguish contributor evidence from independently recaptured results.
+This is initially a deliberate copy of the ordinary GATT machinery. Consolidation will follow concrete reuse requirements. Improvements and additional targets are welcome; preserve workload equivalence and distinguish contributor evidence from independently recaptured results.
