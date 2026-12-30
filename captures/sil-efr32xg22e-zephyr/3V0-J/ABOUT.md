@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-12-21 @ 02:14:08<br>generated on 2026-12-29 @ 23:55:18</sub></p>
+<p align="right"><sub>captured on 2026-12-21 @ 02:14:08<br>generated on 2026-12-30 @ 00:26:33</sub></p>
 
 ## Activity
 
@@ -51,8 +51,6 @@
 - System power management: enabled
 - Controller TX-power configuration: 0 dBm
 - EM2 debugging: disabled with `SL_POWER_MANAGER_INIT_EMU_EM2_DEBUG_ENABLE=0`
-- Ordinary GATT; security and automatic PHY/data-length updates disabled
-- Serial console and logging disabled
 
 ### References
 
