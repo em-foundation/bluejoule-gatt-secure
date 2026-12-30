@@ -1,0 +1,179 @@
+{
+    "id": "bluejoule-gatt-secure:sil-efr32xg22e-zephyr:3V0-J",
+    "schema_version": "1",
+    "generator": {
+        "name": "EM•Scope",
+        "version": "26.2.4"
+    },
+    "units": {
+        "time": "s",
+        "current": "A",
+        "voltage": "V",
+        "power": "W",
+        "energy": "J"
+    },
+    "activity": {
+        "moniker": "bluejoule-gatt-secure",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt-secure.md",
+        "title": "BlueJoule-GATT-Secure",
+        "factoids": [
+            "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
+            "Role: BLE peripheral",
+            "PHY: LE 1M",
+            "TX power: 0 dBm",
+            "Advertising: connectable advertising used only to establish the connection",
+            "Advertising payload: includes the BlueJoule-GATT service UUID in the primary advertising packet",
+            "Scored window: begins with the connection transaction and excludes preceding advertising energy",
+            "Transaction: connect, link-layer setup, targeted service discovery, targeted characteristic discovery, write `Command`, read `Status`, disconnect, return toward idle or sleep",
+            "Discovery: targeted to the benchmark service and characteristics; full generic GATT enumeration is not required",
+            "Service UUID: `0000b100-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic UUID: `0000b101-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic operation: read",
+            "Command characteristic UUID: `0000b102-0000-1000-8000-00805f9b34fb`",
+            "Command characteristic operation: write",
+            "Handle discovery: benchmark central knows the UUIDs but discovers handles at runtime",
+            "Primary measured quantity: energy per completed BlueJoule-GATT transaction",
+            "Conformance basis: observable behavior, not a canonical source implementation",
+            "Addition: LE Secure Connections / Just Works pairing on every transaction",
+            "Addition: establish link encryption before application characteristic data access",
+            "Addition: no bonding and no persistent pairing state",
+            "Transaction: connect, pairing and encryption setup, targeted GATT discovery, write Command (0x04), read Status (0x84), disconnect, return toward idle/sleep",
+            "Scored scope: includes connection, pairing/encryption and application exchange; excludes preceding advertising",
+            "Central: dedicated secure reference central; the ordinary GATT central is not interchangeable",
+            "PHY and nominal TX power: LE 1M, 0 dBm",
+            "Measurement parameters and final scan boundaries require validation before publishing scores"
+        ],
+        "references": []
+    },
+    "platform": {
+        "moniker": "sil-efr32xg22e-zephyr",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/sil-efr32xg22e-zephyr.md",
+        "title": "Silicon Labs EFR32xG22E · Zephyr",
+        "factoids": [
+            "Board model reported by Zephyr: Silicon Labs BRD2710A (xG22 Explorer Kit)",
+            "Zephyr board target: `xg22_ek2710a`",
+            "MCU selected by the board device tree: EFR32MG22E224F512IM40",
+            "Flash: 512 KB",
+            "SRAM: 32 KB",
+            "Software stack: Silicon Labs Zephyr fork, reports Zephyr 4.4.1",
+            "Zephyr repository: `https://github.com/siliconlabssoftware/zephyr`",
+            "Zephyr commit: `f60fcfc44b27852017a302a08dfe236ccf94804a`",
+            "Board target: `xg22_ek2710a`",
+            "Toolchain: Zephyr SDK 1.0.1, GNU Arm GCC 14.3.0",
+            "Tested host environment: Windows; Python 3.13.5, west 1.5.0",
+            "System power management: enabled",
+            "Controller TX-power configuration: 0 dBm",
+            "EM2 debugging: disabled with `SL_POWER_MANAGER_INIT_EMU_EM2_DEBUG_ENABLE=0`"
+        ],
+        "references": [
+            {
+                "title": "Platform configuration and environment inventory",
+                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/sil-efr32xg22e"
+            },
+            {
+                "title": "Common application and build/load instructions",
+                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral"
+            }
+        ]
+    },
+    "power": {
+        "moniker": "bench",
+        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "title": "Bench Supply",
+        "factoids": [
+            "Power source: regulated bench supply",
+            "State of charge: not applicable",
+            "Battery model: none"
+        ],
+        "references": []
+    },
+    "capture": {
+        "name": "3V0-J",
+        "subtitle": "Bench supply · 3V0",
+        "device": "JS220",
+        "created": "2026-12-21T02:14:08.621Z",
+        "generated": "2026-12-30T00:52:19.122Z",
+        "duration": 12,
+        "sampling_rate": 1000000,
+        "sample_count": 12000000,
+        "voltage": {
+            "source": "measured",
+            "avg": 2.9970817667640435,
+            "min": 2.9849727153778076,
+            "max": 3.0034115314483643,
+            "std": 0.0011288060807184606,
+            "droop": 0.012109051386235858
+        },
+        "images": [
+            "event-B.png"
+        ]
+    },
+    "events": {
+        "count": 10,
+        "duration_avg": 0.5,
+        "duration_std": 0,
+        "energy_avg": 0.0007069412724107318,
+        "energy_std": 8.011415381990565e-7
+    },
+    "sleep": {
+        "current_avg": 0.0000012443901382405234,
+        "current_std": 0.000003637205280707895,
+        "power_avg": 0.00000372953899406166
+    },
+    "boundary": {
+        "event_window": {
+            "count": 10,
+            "sample_width": 500000,
+            "duration": 0.5,
+            "first_sample_offset": 691000,
+            "last_sample_end": 10208500,
+            "duration_total": 5,
+            "duration_avg": 0.5,
+            "duration_std": 0
+        },
+        "sleep_window": {
+            "sample_offset": 8991000,
+            "sample_width": 100000,
+            "start": 8.991,
+            "end": 9.091,
+            "duration": 0.1
+        },
+        "accounting_scope": {
+            "sample_offset": 191000,
+            "sample_width": 10000000,
+            "start": 0.191,
+            "end": 10.191,
+            "duration": 9.90275,
+            "measured_current_avg": 0.00023880841209595496,
+            "measured_power_avg": 0.0007157283376426605
+        },
+        "partition": {
+            "event_count": 10,
+            "event_duration_total": 5,
+            "sleep_duration": 4.902749999999999,
+            "sleep_current_avg": 0.0000012443901382405234,
+            "sleep_current_std": 0.000003637205280707895,
+            "event_energy_total": 0.007069412724107318,
+            "modeled_energy": 0.0070876977214104535,
+            "modeled_power_avg": 0.0007157302488107298
+        },
+        "closure_residual": 0.00000267024228156537,
+        "floor_residual": -1.5944030687854236e-7
+    },
+    "measured": {
+        "adv-1s": {
+            "event_energy": 0.0007069412724107318,
+            "energy_per_period": 0.0007088060419077626,
+            "energy_per_day": 61.24084202083069,
+            "emeralds": 1.3063177670350858
+        }
+    },
+    "projections": {
+        "adv-10s": {
+            "event_energy": 0.0007069412724107318,
+            "energy_per_period": 0.0007423718928543175,
+            "energy_per_day": 6.4140931542613036,
+            "emeralds": 12.472534788000505
+        }
+    }
+}

@@ -1,0 +1,155 @@
+span:
+    offset: 0
+    width: 13000000
+events:
+    -
+        offset: 431750
+        width: 1500000
+    -
+        offset: 2958750
+        width: 1500000
+    -
+        offset: 5294250
+        width: 1500000
+    -
+        offset: 7095250
+        width: 1500000
+    -
+        offset: 9423000
+        width: 1500000
+    -
+        offset: 11215750
+        width: 1500000
+excluded:
+    -
+        offset: 44000
+        width: 6000
+    -
+        offset: 107500
+        width: 6250
+    -
+        offset: 170000
+        width: 8250
+    -
+        offset: 230000
+        width: 6250
+    -
+        offset: 296250
+        width: 6250
+    -
+        offset: 365000
+        width: 6250
+    -
+        offset: 1976250
+        width: 9750
+    -
+        offset: 2048500
+        width: 6500
+    -
+        offset: 2116250
+        width: 6250
+    -
+        offset: 2181750
+        width: 7000
+    -
+        offset: 2250000
+        width: 6250
+    -
+        offset: 2315000
+        width: 6250
+    -
+        offset: 2381750
+        width: 7000
+    -
+        offset: 2442500
+        width: 6250
+    -
+        offset: 2510000
+        width: 6250
+    -
+        offset: 2575000
+        width: 6250
+    -
+        offset: 2635000
+        width: 6500
+    -
+        offset: 2697500
+        width: 6750
+    -
+        offset: 2759750
+        width: 6500
+    -
+        offset: 2827500
+        width: 6250
+    -
+        offset: 2892500
+        width: 6250
+    -
+        offset: 4965250
+        width: 9500
+    -
+        offset: 5035750
+        width: 6250
+    -
+        offset: 5103000
+        width: 8000
+    -
+        offset: 5165250
+        width: 8000
+    -
+        offset: 5234250
+        width: 6250
+    -
+        offset: 6965250
+        width: 10750
+    -
+        offset: 7032000
+        width: 7250
+    -
+        offset: 8965500
+        width: 9750
+    -
+        offset: 9035000
+        width: 6250
+    -
+        offset: 9100000
+        width: 8000
+    -
+        offset: 9164750
+        width: 6250
+    -
+        offset: 9229750
+        width: 6250
+    -
+        offset: 9296000
+        width: 6250
+    -
+        offset: 9356000
+        width: 6500
+    -
+        offset: 10965750
+        width: 8750
+    -
+        offset: 11030000
+        width: 6500
+    -
+        offset: 11092750
+        width: 8500
+    -
+        offset: 11155250
+        width: 6250
+    -
+        offset: 12965750
+        width: 9500
+event_width: 1500000
+sleep:
+    avg: 0.00002266778081320808
+    std: 0.000001252474696615243
+    'off': 1850000
+    width: 100000
+options:
+    - '--gap 15'
+    - '--min-duration 75'
+    - '--sleep-window 100'
+    - '--event-window 1500'
+version: 26.2.4
